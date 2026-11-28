@@ -61,7 +61,7 @@
     "2026-Q1": 22,
     "2026-Q2": 166,
     "2026-Q3": 112,
-    "2026-Q4": 221
+    "2026-Q4": 260
   },
   "langRepoCount": {
     "JavaScript": 33,
@@ -81,7 +81,7 @@
     "MATLAB": 1
   },
   "langStarCount": {
-    "C": 11,
+    "C": 12,
     "TypeScript": 9,
     "CSS": 4,
     "C++": 4,
@@ -91,7 +91,7 @@
     "Python": 1
   },
   "langCommitCount": {
-    "JavaScript": 665,
+    "JavaScript": 704,
     "HTML": 419,
     "TypeScript": 399,
     "C": 144,
@@ -113,17 +113,17 @@
     "ieeesbtkmce": 174,
     "pika-v2": 134,
     "pika-app": 107,
+    "ashad-red": 67,
     "e-labInnovations": 67,
     "ashad": 63,
     "anzarianz-app": 51,
-    "CampusCast-app": 44,
-    "DSP-LAB": 41
+    "CampusCast-app": 44
   },
   "repoStarCount": {
     "dafit-canvas": 8,
     "FitPro-LT715-TLSR8232": 5,
+    "FitPro-LP715-PHY6222": 4,
     "SketchwareLibrary": 4,
-    "FitPro-LP715-PHY6222": 3,
     "ch549-link": 2,
     "e-labInnovations": 2,
     "ieeesbtkmce": 2,
@@ -137,17 +137,17 @@
     "ieeesbtkmce": "WordPress theme for IEEE SB TKMCE",
     "pika-v2": null,
     "pika-app": null,
+    "ashad-red": "Deploy Node-RED on Render.com free hosting.",
     "e-labInnovations": "My Profile",
     "ashad": "Ashad  - A WordPress theme",
     "anzarianz-app": "Anzarianz App",
-    "CampusCast-app": "An IoT-Based Announcement System App",
-    "DSP-LAB": "Digital Signal Processing Lab Codes"
+    "CampusCast-app": "An IoT-Based Announcement System App"
   },
   "repoStarCountDescriptions": {
     "dafit-canvas": "DaFit Canvas is a browser-based visual editor for designing smartwatch faces compatible with the Da Fit / MoYoung ecosystem. Import an existing Type C .bin, swap assets, retouch positions, regenerate digits from a font, and export a watch-ready binary — without ever touching a hex editor.",
     "FitPro-LT715-TLSR8232": "Reverse engineering and custom firmware development for the FitPro LT715 Smartwatch, which uses the Telink TLSR8232 SoC.",
-    "SketchwareLibrary": null,
     "FitPro-LP715-PHY6222": "Reverse engineering and custom firmware development for the FitPro LP715 Smartwatch, which uses the PHY6222 SoC.",
+    "SketchwareLibrary": null,
     "ch549-link": "Browser-based firmware flasher that turns a WCH-Link debug probe into a single-wire CH32V003 programmer.",
     "e-labInnovations": "My Profile",
     "ieeesbtkmce": "WordPress theme for IEEE SB TKMCE",
