@@ -61,7 +61,7 @@
     "2026-Q1": 22,
     "2026-Q2": 166,
     "2026-Q3": 112,
-    "2026-Q4": 306
+    "2026-Q4": 318
   },
   "langRepoCount": {
     "JavaScript": 33,
@@ -92,8 +92,8 @@
   },
   "langCommitCount": {
     "JavaScript": 736,
+    "TypeScript": 425,
     "HTML": 419,
-    "TypeScript": 413,
     "C": 144,
     "C++": 71,
     "Unknown": 71,
