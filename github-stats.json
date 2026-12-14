@@ -61,7 +61,7 @@
     "2026-Q1": 22,
     "2026-Q2": 166,
     "2026-Q3": 112,
-    "2026-Q4": 348
+    "2026-Q4": 430
   },
   "langRepoCount": {
     "JavaScript": 33,
@@ -92,7 +92,7 @@
   },
   "langCommitCount": {
     "JavaScript": 739,
-    "TypeScript": 456,
+    "TypeScript": 538,
     "HTML": 419,
     "C": 144,
     "C++": 71,
@@ -113,11 +113,11 @@
     "ieeesbtkmce": 174,
     "pika-v2": 152,
     "pika-app": 116,
+    "sargamela-v2": 95,
     "ashad-red": 67,
     "e-labInnovations": 67,
     "ashad": 63,
-    "anzarianz-app": 51,
-    "CampusCast-app": 44
+    "anzarianz-app": 51
   },
   "repoStarCount": {
     "dafit-canvas": 10,
@@ -137,11 +137,11 @@
     "ieeesbtkmce": "WordPress theme for IEEE SB TKMCE",
     "pika-v2": null,
     "pika-app": null,
+    "sargamela-v2": null,
     "ashad-red": "Deploy Node-RED on Render.com free hosting.",
     "e-labInnovations": "My Profile",
     "ashad": "Ashad  - A WordPress theme",
-    "anzarianz-app": "Anzarianz App",
-    "CampusCast-app": "An IoT-Based Announcement System App"
+    "anzarianz-app": "Anzarianz App"
   },
   "repoStarCountDescriptions": {
     "dafit-canvas": "DaFit Canvas is a browser-based visual editor for designing smartwatch faces compatible with the Da Fit / MoYoung ecosystem. Import an existing Type C .bin, swap assets, retouch positions, regenerate digits from a font, and export a watch-ready binary — without ever touching a hex editor.",
