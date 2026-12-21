@@ -4,7 +4,7 @@
     "createdAt": 1511527022000,
     "collaborators": 0,
     "diskUsage": 0,
-    "followers": 29,
+    "followers": 30,
     "following": 33,
     "id": 33958126,
     "ownedPrivateRepos": 0,
@@ -61,7 +61,7 @@
     "2026-Q1": 22,
     "2026-Q2": 166,
     "2026-Q3": 112,
-    "2026-Q4": 444
+    "2026-Q4": 445
   },
   "langRepoCount": {
     "JavaScript": 33,
@@ -81,8 +81,8 @@
     "MATLAB": 1
   },
   "langStarCount": {
-    "C": 12,
-    "TypeScript": 11,
+    "C": 13,
+    "TypeScript": 12,
     "CSS": 4,
     "C++": 4,
     "JavaScript": 3,
@@ -92,7 +92,7 @@
   },
   "langCommitCount": {
     "JavaScript": 740,
-    "TypeScript": 551,
+    "TypeScript": 552,
     "HTML": 419,
     "C": 144,
     "C++": 71,
@@ -120,9 +120,9 @@
     "anzarianz-app": 51
   },
   "repoStarCount": {
-    "dafit-canvas": 10,
+    "dafit-canvas": 11,
+    "FitPro-LP715-PHY6222": 5,
     "FitPro-LT715-TLSR8232": 5,
-    "FitPro-LP715-PHY6222": 4,
     "SketchwareLibrary": 4,
     "ch549-link": 2,
     "e-labInnovations": 2,
@@ -145,8 +145,8 @@
   },
   "repoStarCountDescriptions": {
     "dafit-canvas": "DaFit Canvas is a browser-based visual editor for designing smartwatch faces compatible with the Da Fit / MoYoung ecosystem. Import an existing Type C .bin, swap assets, retouch positions, regenerate digits from a font, and export a watch-ready binary — without ever touching a hex editor.",
-    "FitPro-LT715-TLSR8232": "Reverse engineering and custom firmware development for the FitPro LT715 Smartwatch, which uses the Telink TLSR8232 SoC.",
     "FitPro-LP715-PHY6222": "Reverse engineering and custom firmware development for the FitPro LP715 Smartwatch, which uses the PHY6222 SoC.",
+    "FitPro-LT715-TLSR8232": "Reverse engineering and custom firmware development for the FitPro LT715 Smartwatch, which uses the Telink TLSR8232 SoC.",
     "SketchwareLibrary": null,
     "ch549-link": "Browser-based firmware flasher that turns a WCH-Link debug probe into a single-wire CH32V003 programmer.",
     "e-labInnovations": "My Profile",
