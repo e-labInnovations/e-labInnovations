@@ -82,7 +82,7 @@
   },
   "langStarCount": {
     "C": 14,
-    "TypeScript": 13,
+    "TypeScript": 14,
     "CSS": 4,
     "C++": 4,
     "JavaScript": 3,
@@ -120,7 +120,7 @@
     "anzarianz-app": 51
   },
   "repoStarCount": {
-    "dafit-canvas": 12,
+    "dafit-canvas": 13,
     "FitPro-LT715-TLSR8232": 6,
     "FitPro-LP715-PHY6222": 5,
     "SketchwareLibrary": 4,
